@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": "83a3b2d2-c281-415b-a416-7fae65c4c7e5",
+  "collection": "taldeak",
+  "title": "Belako",
+  "slug": "belako",
+  "uri": "/belako",
+  "irudia": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+  "irudia_tamainak": {
+   "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+   "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp",
+   "1600x800": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/bc32856ef5e07422508c54a14c8c73ba/belako_hamen_C.webp",
+   "800x450": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/ad2b36341e5b8d368a692728650b9c7c/belako_hamen_C.webp"
+  },
+  "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+  "irudi_karratua_tamainak": {
+   "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+   "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp"
+  },
+  "generoak": [
+   "popa",
+   "rocka"
+  ],
+  "herria": "Mungia",
+  "lurraldea": "Bizkaia",
+  "artista_mota": "band"
+ }
+}
