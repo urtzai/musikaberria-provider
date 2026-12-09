@@ -1,0 +1,76 @@
+{
+ "data": [
+  {
+   "id": "7fc556f1-c501-4bfb-a63f-401ad7e2087c",
+   "collection": "podcast_atalak",
+   "title": "Sara Zozaiarekin estreinatu da MurMur",
+   "slug": "sara-zozaiarekin-estreinatu-da-murmur",
+   "date": "2026-02-26 04:00:00",
+   "atal_zenbakia": 1,
+   "mota": "elkarrizketa",
+   "iraupena_segundotan": 1755,
+   "podcasta": {
+    "id": "1f852ff9-d8e6-4756-912f-afd4e8258f0f",
+    "collection": "podcastak",
+    "slug": "murmur",
+    "title": "MurMur",
+    "uri": "/podcasta/murmur",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2026/10/murmur_berde_urdin_rosa-(2).jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/e3f8f8b1797a601e91c40fb9630c8644/murmur_berde_urdin_rosa-%282%29.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/ff70e28f6f1f3d3d93c924b63eb7e8c1/murmur_berde_urdin_rosa-%282%29.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/dd62c5821a8254a0dc07426cc03472cf/murmur_berde_urdin_rosa-%282%29.webp"
+    },
+    "aurkezlea": "Gorka Erostarbe"
+   }
+  },
+  {
+   "id": "e2f80b60-7817-423c-8afd-3b6134db32ff",
+   "collection": "podcast_atalak",
+   "title": "Natali, Bakelite, Unidad Alavesa, Mateo Zikuta…",
+   "slug": "natali-bakelite-unidad-alavesa-mateo-zikuta",
+   "date": "2026-03-05 04:00:00",
+   "atal_zenbakia": 2,
+   "mota": null,
+   "iraupena_segundotan": 1183,
+   "podcasta": {
+    "id": "1f852ff9-d8e6-4756-912f-afd4e8258f0f",
+    "collection": "podcastak",
+    "slug": "murmur",
+    "title": "MurMur",
+    "uri": "/podcasta/murmur",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2026/10/murmur_berde_urdin_rosa-(2).jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/e3f8f8b1797a601e91c40fb9630c8644/murmur_berde_urdin_rosa-%282%29.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/ff70e28f6f1f3d3d93c924b63eb7e8c1/murmur_berde_urdin_rosa-%282%29.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/dd62c5821a8254a0dc07426cc03472cf/murmur_berde_urdin_rosa-%282%29.webp"
+    },
+    "aurkezlea": "Gorka Erostarbe"
+   }
+  },
+  {
+   "id": "372276ec-ad33-4c13-9194-73276f32e93c",
+   "collection": "podcast_atalak",
+   "title": "Mateo Zikuta raperoa elkarrizketatuko dugu",
+   "slug": "mateo-zikuta-raperoa-elkarrizketatuko-dugu",
+   "date": "2026-03-12 04:00:00",
+   "atal_zenbakia": 3,
+   "mota": "elkarrizketa",
+   "iraupena_segundotan": 1832,
+   "podcasta": {
+    "id": "1f852ff9-d8e6-4756-912f-afd4e8258f0f",
+    "collection": "podcastak",
+    "slug": "murmur",
+    "title": "MurMur",
+    "uri": "/podcasta/murmur",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2026/10/murmur_berde_urdin_rosa-(2).jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/e3f8f8b1797a601e91c40fb9630c8644/murmur_berde_urdin_rosa-%282%29.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/ff70e28f6f1f3d3d93c924b63eb7e8c1/murmur_berde_urdin_rosa-%282%29.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/dd62c5821a8254a0dc07426cc03472cf/murmur_berde_urdin_rosa-%282%29.webp"
+    },
+    "aurkezlea": "Gorka Erostarbe"
+   }
+  }
+ ]
+}

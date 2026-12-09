@@ -1,0 +1,36 @@
+{
+ "data": [
+  {
+   "id": "1f852ff9-d8e6-4756-912f-afd4e8258f0f",
+   "collection": "podcastak",
+   "title": "MurMur",
+   "slug": "murmur",
+   "uri": "/podcasta/murmur",
+   "irudia": "https://www.musikaberria.eus/storage/assets/2026/10/murmur_berde_urdin_rosa-(2).jpg",
+   "irudia_tamainak": {
+    "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/e3f8f8b1797a601e91c40fb9630c8644/murmur_berde_urdin_rosa-%282%29.webp",
+    "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/ff70e28f6f1f3d3d93c924b63eb7e8c1/murmur_berde_urdin_rosa-%282%29.webp",
+    "700x700": "https://www.musikaberria.eus/img/containers/assets/2026/10/murmur_berde_urdin_rosa-%282%29.jpg/dd62c5821a8254a0dc07426cc03472cf/murmur_berde_urdin_rosa-%282%29.webp"
+   },
+   "date": "2026-02-23",
+   "aurkezlea": "Gorka Erostarbe",
+   "atal_kopurua": 29
+  },
+  {
+   "id": "837b2056-9209-4ffb-b5b7-8e0e4db6392f",
+   "collection": "podcastak",
+   "title": "Dunbala",
+   "slug": "dunbala",
+   "uri": "/podcasta/dunbala",
+   "irudia": "https://www.musikaberria.eus/storage/assets/dunbala-podcasta.png",
+   "irudia_tamainak": {
+    "200x200": "https://www.musikaberria.eus/img/containers/assets/dunbala-podcasta.png/5c57e34275afe4d6af19972d0f031458/dunbala-podcasta.webp",
+    "400x400": "https://www.musikaberria.eus/img/containers/assets/dunbala-podcasta.png/4c75b98b1c87e3362d19d57f0030e7f4/dunbala-podcasta.webp",
+    "700x700": "https://www.musikaberria.eus/img/containers/assets/dunbala-podcasta.png/2b45b036e4891307a16a17db0865653a/dunbala-podcasta.webp"
+   },
+   "date": "2026-10-06",
+   "aurkezlea": "Jagoba Salvador, Eneritz Furyak, Ihintza Orbegozo.",
+   "atal_kopurua": 87
+  }
+ ]
+}

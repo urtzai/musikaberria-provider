@@ -1,0 +1,125 @@
+{
+ "data": {
+  "id": "11297090-f0e8-4796-9838-7c5d9edf7605",
+  "collection": "diskoak",
+  "title": "Bele beltzak baino ez",
+  "slug": "bele-beltzak-baino-ez",
+  "uri": "/belako/bele-beltzak-baino-ez",
+  "irudia": "https://www.musikaberria.eus/storage/assets/2020/07/Captura-de-pantalla-2020-07-02-a-las-12.07.25.png",
+  "irudia_tamainak": {
+   "200x200": "https://www.musikaberria.eus/img/containers/assets/2020/07/Captura-de-pantalla-2020-07-02-a-las-12.07.25.png/da9b4d6713fb9cf4f91ad75c01e7f98b/Captura-de-pantalla-2020-07-02-a-las-12.07.25.webp",
+   "400x400": "https://www.musikaberria.eus/img/containers/assets/2020/07/Captura-de-pantalla-2020-07-02-a-las-12.07.25.png/4a38c61dcf2be140848e4dad8a0938f1/Captura-de-pantalla-2020-07-02-a-las-12.07.25.webp",
+   "700x700": "https://www.musikaberria.eus/img/containers/assets/2020/07/Captura-de-pantalla-2020-07-02-a-las-12.07.25.png/400a226f2d19d4ffb4245c7bebfa6c6f/Captura-de-pantalla-2020-07-02-a-las-12.07.25.webp"
+  },
+  "generoak": [
+   "popa",
+   "rocka"
+  ],
+  "taldea": {
+   "id": "83a3b2d2-c281-415b-a416-7fae65c4c7e5",
+   "collection": "taldeak",
+   "slug": "belako",
+   "title": "Belako",
+   "uri": "/belako",
+   "irudia": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+   "irudia_tamainak": {
+    "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+    "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp",
+    "1600x800": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/bc32856ef5e07422508c54a14c8c73ba/belako_hamen_C.webp",
+    "800x450": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/ad2b36341e5b8d368a692728650b9c7c/belako_hamen_C.webp"
+   },
+   "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+   "irudi_karratua_tamainak": {
+    "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+    "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp"
+   }
+  },
+  "urtea": 2014,
+  "formatu_nagusia": "EP",
+  "relations": {
+   "tracklist": [
+    {
+     "id": "daa3fcba-f1e1-4490-839c-cc818e36a4d9",
+     "collection": "abestiak",
+     "title": "Mum",
+     "slug": "_mum",
+     "artista_nagusia": {
+      "id": "83a3b2d2-c281-415b-a416-7fae65c4c7e5",
+      "collection": "taldeak",
+      "slug": "belako",
+      "title": "Belako",
+      "uri": "/belako",
+      "irudia": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudia_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp",
+       "1600x800": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/bc32856ef5e07422508c54a14c8c73ba/belako_hamen_C.webp",
+       "800x450": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/ad2b36341e5b8d368a692728650b9c7c/belako_hamen_C.webp"
+      },
+      "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudi_karratua_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp"
+      }
+     },
+     "iraupena_segundotan": null,
+     "iturria": null
+    },
+    {
+     "id": "720548d9-ee65-4c97-bcbc-6d422e285a10",
+     "collection": "abestiak",
+     "title": "Crime",
+     "slug": "_crime",
+     "artista_nagusia": {
+      "id": "83a3b2d2-c281-415b-a416-7fae65c4c7e5",
+      "collection": "taldeak",
+      "slug": "belako",
+      "title": "Belako",
+      "uri": "/belako",
+      "irudia": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudia_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp",
+       "1600x800": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/bc32856ef5e07422508c54a14c8c73ba/belako_hamen_C.webp",
+       "800x450": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/ad2b36341e5b8d368a692728650b9c7c/belako_hamen_C.webp"
+      },
+      "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudi_karratua_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp"
+      }
+     },
+     "iraupena_segundotan": null,
+     "iturria": null
+    },
+    {
+     "id": "5c771e86-2929-4349-b40a-c87217532f27",
+     "collection": "abestiak",
+     "title": "\"..\"",
+     "slug": "1",
+     "artista_nagusia": {
+      "id": "83a3b2d2-c281-415b-a416-7fae65c4c7e5",
+      "collection": "taldeak",
+      "slug": "belako",
+      "title": "Belako",
+      "uri": "/belako",
+      "irudia": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudia_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp",
+       "1600x800": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/bc32856ef5e07422508c54a14c8c73ba/belako_hamen_C.webp",
+       "800x450": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/ad2b36341e5b8d368a692728650b9c7c/belako_hamen_C.webp"
+      },
+      "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2016/05/belako_hamen_C.jpg",
+      "irudi_karratua_tamainak": {
+       "200x200": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/1e732118b71a5e32823d92d480e47334/belako_hamen_C.webp",
+       "400x400": "https://www.musikaberria.eus/img/containers/assets/2016/05/belako_hamen_C.jpg/e460a8f1b13d6bbc8d6301a6648fb5de/belako_hamen_C.webp"
+      }
+     },
+     "iraupena_segundotan": null,
+     "iturria": "youtube"
+    }
+   ]
+  }
+ }
+}
