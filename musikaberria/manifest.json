@@ -1,0 +1,13 @@
+{
+  "type": "music",
+  "domain": "musikaberria",
+  "stage": "beta",
+  "name": "Musika Berria",
+  "description": "Basque music from musikaberria.eus: artists, albums, songs, playlists and podcasts.",
+  "codeowners": ["@urtzai"],
+  "provides": ["artist", "album", "track", "playlist", "podcast"],
+  "requirements": [],
+  "documentation": "https://github.com/urtzai/musikaberria-provider#readme",
+  "support_url": "https://github.com/urtzai/musikaberria-provider/issues",
+  "multi_instance": false
+}
