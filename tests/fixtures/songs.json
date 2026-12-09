@@ -1,0 +1,370 @@
+{
+ "data": [
+  {
+   "id": "cdb370af-bdb5-4c69-8eec-acdcdff51d39",
+   "collection": "abestiak",
+   "title": "Work song",
+   "slug": "work-song",
+   "published": true,
+   "artista_nagusia": {
+    "id": "4aa84d1e-e728-48f1-a86b-208c80cafbda",
+    "collection": "taldeak",
+    "slug": "peppermint-sextet",
+    "title": "Peppermint Sextet",
+    "uri": "/peppermint-sextet",
+    "irudia": "https://www.musikaberria.eus/storage/assets/peppermint-sextet.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/c5d6c7e3797bb88b006120fb0fdc0590/peppermint-sextet.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/039773d98a4e6773977b73c529a43a67/peppermint-sextet.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/af9ffdbfbbe5c39d5055847b0959341f/peppermint-sextet.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/b33d8514a898638009d21d4de6c14b4d/peppermint-sextet.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/peppermint-sextet.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/c5d6c7e3797bb88b006120fb0fdc0590/peppermint-sextet.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet.jpg/039773d98a4e6773977b73c529a43a67/peppermint-sextet.webp"
+    }
+   },
+   "diskoa": {
+    "id": "3d54c45d-ebec-46c2-a3ac-d09625424ab3",
+    "collection": "diskoak",
+    "slug": "bixi-bixi-zuzenean",
+    "title": "Bixi Bixi Zuzenean",
+    "uri": "/peppermint-sextet/bixi-bixi-zuzenean",
+    "irudia": "https://www.musikaberria.eus/storage/assets/peppermint-sextet_bixi-bixi-zuzenean.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet_bixi-bixi-zuzenean.jpg/548e884b658ff751689535dee5441cae/peppermint-sextet_bixi-bixi-zuzenean.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet_bixi-bixi-zuzenean.jpg/35f09eb6b0d2044c5b6291853dba05fc/peppermint-sextet_bixi-bixi-zuzenean.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/peppermint-sextet_bixi-bixi-zuzenean.jpg/3a21f057da7bcf092e9e9db42dcfaa8d/peppermint-sextet_bixi-bixi-zuzenean.webp"
+    }
+   },
+   "generoak": [
+    "jazza",
+    "ska"
+   ],
+   "date": "2026-12-08",
+   "iraupena_segundotan": null,
+   "iturria": null
+  },
+  {
+   "id": "59608830-0b6d-4807-ad3c-837817141a40",
+   "collection": "abestiak",
+   "title": "Korrika (Txekor mix)",
+   "slug": "4-korrika-txekor-mix",
+   "published": true,
+   "artista_nagusia": {
+    "id": "7be58c73-7bbe-489a-906c-f19a44ca6c80",
+    "collection": "taldeak",
+    "slug": "dj-txekor",
+    "title": "DJ Txekor",
+    "uri": "/dj-txekor",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/e544cc4a4bcf8bd905d25aff045498df/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/58682221dda2117c7fed5d6074cecb4e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/6725699cb31693ad0f41545ee9b66acf/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/ced4e4b87b3a0866c7700d73b7371dca/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/b0e278cf374dd4bb1bc6d38b80b81739/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/2d2fe9e4c8dc4fcb6b1013547e1f3e5c/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp"
+    }
+   },
+   "diskoa": {
+    "id": "828ab64c-6c49-4774-9fdb-a097913196f5",
+    "collection": "diskoak",
+    "slug": "ez-do-pentsuik",
+    "title": "Ez Do Pentsuik",
+    "uri": "/dj-txekor/ez-do-pentsuik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/24e2bb4585bed3e542bb02467a0bcd8f/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/8956b9ff5923328eff8360cedaa612c0/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/9fb1c25a8ff455226cd6495530bb04a6/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp"
+    }
+   },
+   "generoak": [
+    "elektronikoa"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": 72,
+   "iturria": "audioa"
+  },
+  {
+   "id": "0fa3ba87-8a11-4dc5-8e1c-2ff40d10c163",
+   "collection": "abestiak",
+   "title": "Side B",
+   "slug": "side-b",
+   "published": true,
+   "artista_nagusia": {
+    "id": "6c8cd19b-18f0-4f5d-a4cb-97f10a4ce8c8",
+    "collection": "taldeak",
+    "slug": "akauzazte",
+    "title": "Akauzazte",
+    "uri": "/akauzazte",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2026/07/akauzazte_3.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/becc57fef6ed3dbbd6342c100262fa3c/akauzazte_3.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/7e176e7ce1c47931a742865c2023f5dd/akauzazte_3.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/793c1aaf5a7eb3afa6dd2c19d730e84e/akauzazte_3.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/3054c88f9c8eff50f9838b00088681bf/akauzazte_3.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2026/07/akauzazte_3.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/becc57fef6ed3dbbd6342c100262fa3c/akauzazte_3.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2026/07/akauzazte_3.jpg/7e176e7ce1c47931a742865c2023f5dd/akauzazte_3.webp"
+    }
+   },
+   "diskoa": {
+    "id": "091a15fb-7c79-4842-ac59-c6b8b24808b1",
+    "collection": "diskoak",
+    "slug": "luzokertzarrak",
+    "title": "Luzokertzarrak",
+    "uri": "/akauzazte/luzokertzarrak",
+    "irudia": "https://www.musikaberria.eus/storage/assets/akauzazte-luzokertzarrak-azala-ep.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/akauzazte-luzokertzarrak-azala-ep.jpg/b36400c583059365c6c79e9151483c52/akauzazte-luzokertzarrak-azala-ep.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/akauzazte-luzokertzarrak-azala-ep.jpg/aebdc4d0fd72c122be6a148d47505f00/akauzazte-luzokertzarrak-azala-ep.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/akauzazte-luzokertzarrak-azala-ep.jpg/63319365dfd1514f7bee8d9265443b5b/akauzazte-luzokertzarrak-azala-ep.webp"
+    }
+   },
+   "generoak": [
+    "post-rocka",
+    "esperimentala"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": null,
+   "iturria": "bandcamp"
+  },
+  {
+   "id": "efe6ac90-36ec-4304-aac4-7fa9b407a582",
+   "collection": "abestiak",
+   "title": "Segi dezala dantzak",
+   "slug": "segi-dezala-dantzak",
+   "published": true,
+   "artista_nagusia": {
+    "id": "b9e23cc3-8cc2-4bb7-bdd2-bd398f3e81ab",
+    "collection": "taldeak",
+    "slug": "xutik",
+    "title": "Xutik",
+    "uri": "/xutik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2022/05/Xutik-2022.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/bdeed5bae7e5b2008fac78d6c0107aea/Xutik-2022.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/604ad282d6c6bc64bb5f0b5ec9266d50/Xutik-2022.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/878c926e236bbc128a144e10e0067281/Xutik-2022.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/2f413a7f3dc66d478685b9e7f4dca5fc/Xutik-2022.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2022/05/Xutik-2022.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/bdeed5bae7e5b2008fac78d6c0107aea/Xutik-2022.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/604ad282d6c6bc64bb5f0b5ec9266d50/Xutik-2022.webp"
+    }
+   },
+   "diskoa": {
+    "id": "a6e40f1b-a769-42af-8021-790fa6653f2a",
+    "collection": "diskoak",
+    "slug": "entrexantak-eta",
+    "title": "Entrexantak eta ...",
+    "uri": "/xutik/entrexantak-eta",
+    "irudia": "https://www.musikaberria.eus/storage/assets/xutik-entrexantak-lp-azala.jpeg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/2253ac2ce8b57f55f04fa67110c791c2/xutik-entrexantak-lp-azala.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/fe813b3c2aba617ad243d6b7abc63690/xutik-entrexantak-lp-azala.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/2ee65c627f929c4cde717227f2943a12/xutik-entrexantak-lp-azala.webp"
+    }
+   },
+   "generoak": [
+    "rocka",
+    "reggaea",
+    "ska"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": null,
+   "iturria": "youtube"
+  },
+  {
+   "id": "59608830-0b6d-4807-ad3c-837817141a40",
+   "collection": "abestiak",
+   "title": "Korrika (Txekor mix)",
+   "slug": "4-korrika-txekor-mix",
+   "published": true,
+   "artista_nagusia": {
+    "id": "7be58c73-7bbe-489a-906c-f19a44ca6c80",
+    "collection": "taldeak",
+    "slug": "dj-txekor",
+    "title": "DJ Txekor",
+    "uri": "/dj-txekor",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/e544cc4a4bcf8bd905d25aff045498df/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/58682221dda2117c7fed5d6074cecb4e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/6725699cb31693ad0f41545ee9b66acf/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/ced4e4b87b3a0866c7700d73b7371dca/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/b0e278cf374dd4bb1bc6d38b80b81739/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/2d2fe9e4c8dc4fcb6b1013547e1f3e5c/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp"
+    }
+   },
+   "diskoa": {
+    "id": "828ab64c-6c49-4774-9fdb-a097913196f5",
+    "collection": "diskoak",
+    "slug": "ez-do-pentsuik",
+    "title": "Ez Do Pentsuik",
+    "uri": "/dj-txekor/ez-do-pentsuik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/24e2bb4585bed3e542bb02467a0bcd8f/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/8956b9ff5923328eff8360cedaa612c0/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/9fb1c25a8ff455226cd6495530bb04a6/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp"
+    }
+   },
+   "generoak": [
+    "elektronikoa"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": 72,
+   "iturria": "audioa"
+  },
+  {
+   "id": "544aa50b-ff95-4c1b-9951-a9b1013da0ac",
+   "collection": "abestiak",
+   "title": "Kupela mashup V.2",
+   "slug": "2-kupela-mashup-v2",
+   "published": true,
+   "artista_nagusia": {
+    "id": "7be58c73-7bbe-489a-906c-f19a44ca6c80",
+    "collection": "taldeak",
+    "slug": "dj-txekor",
+    "title": "DJ Txekor",
+    "uri": "/dj-txekor",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/e544cc4a4bcf8bd905d25aff045498df/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/58682221dda2117c7fed5d6074cecb4e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/6725699cb31693ad0f41545ee9b66acf/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/ced4e4b87b3a0866c7700d73b7371dca/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/b0e278cf374dd4bb1bc6d38b80b81739/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/2d2fe9e4c8dc4fcb6b1013547e1f3e5c/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp"
+    }
+   },
+   "diskoa": {
+    "id": "828ab64c-6c49-4774-9fdb-a097913196f5",
+    "collection": "diskoak",
+    "slug": "ez-do-pentsuik",
+    "title": "Ez Do Pentsuik",
+    "uri": "/dj-txekor/ez-do-pentsuik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/24e2bb4585bed3e542bb02467a0bcd8f/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/8956b9ff5923328eff8360cedaa612c0/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/9fb1c25a8ff455226cd6495530bb04a6/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp"
+    }
+   },
+   "generoak": [
+    "elektronikoa"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": 231,
+   "iturria": "audioa"
+  },
+  {
+   "id": "33fa5b8c-b0dd-41a2-8dcb-2a99d1956bbb",
+   "collection": "abestiak",
+   "title": "Brinkola intro (Txekor remix)",
+   "slug": "1-brinkola-intro-txekor-remix",
+   "published": true,
+   "artista_nagusia": {
+    "id": "7be58c73-7bbe-489a-906c-f19a44ca6c80",
+    "collection": "taldeak",
+    "slug": "dj-txekor",
+    "title": "DJ Txekor",
+    "uri": "/dj-txekor",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/e544cc4a4bcf8bd905d25aff045498df/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/58682221dda2117c7fed5d6074cecb4e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/6725699cb31693ad0f41545ee9b66acf/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.jpg/ced4e4b87b3a0866c7700d73b7371dca/v3-irudia-b93529cca978adbebf1bd028f351c352444b85cf78758f26af6b74cedeb12b03.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/b0e278cf374dd4bb1bc6d38b80b81739/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca0-2683-7b95-8aa5-c268718ba90e/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.jpg/2d2fe9e4c8dc4fcb6b1013547e1f3e5c/v3-irudi_karratua-84e7d3af99c84ff561cc8e6cf047da21cbaa2774015fc31e51ceb655ab6cb4d0.webp"
+    }
+   },
+   "diskoa": {
+    "id": "828ab64c-6c49-4774-9fdb-a097913196f5",
+    "collection": "diskoak",
+    "slug": "ez-do-pentsuik",
+    "title": "Ez Do Pentsuik",
+    "uri": "/dj-txekor/ez-do-pentsuik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/24e2bb4585bed3e542bb02467a0bcd8f/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/8956b9ff5923328eff8360cedaa612c0/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/creator-approved/01a24ca6-96e2-7c08-a890-43673515b1d4/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.jpg/9fb1c25a8ff455226cd6495530bb04a6/v1-irudia-43a550d741242ae89416fac29858f117335de7e6e1fb7bb1f14f02f249482aaa.webp"
+    }
+   },
+   "generoak": [
+    "elektronikoa"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": 44,
+   "iturria": "audioa"
+  },
+  {
+   "id": "efe6ac90-36ec-4304-aac4-7fa9b407a582",
+   "collection": "abestiak",
+   "title": "Segi dezala dantzak",
+   "slug": "segi-dezala-dantzak",
+   "published": true,
+   "artista_nagusia": {
+    "id": "b9e23cc3-8cc2-4bb7-bdd2-bd398f3e81ab",
+    "collection": "taldeak",
+    "slug": "xutik",
+    "title": "Xutik",
+    "uri": "/xutik",
+    "irudia": "https://www.musikaberria.eus/storage/assets/2022/05/Xutik-2022.jpg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/bdeed5bae7e5b2008fac78d6c0107aea/Xutik-2022.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/604ad282d6c6bc64bb5f0b5ec9266d50/Xutik-2022.webp",
+     "1600x800": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/878c926e236bbc128a144e10e0067281/Xutik-2022.webp",
+     "800x450": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/2f413a7f3dc66d478685b9e7f4dca5fc/Xutik-2022.webp"
+    },
+    "irudi_karratua": "https://www.musikaberria.eus/storage/assets/2022/05/Xutik-2022.jpg",
+    "irudi_karratua_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/bdeed5bae7e5b2008fac78d6c0107aea/Xutik-2022.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/2022/05/Xutik-2022.jpg/604ad282d6c6bc64bb5f0b5ec9266d50/Xutik-2022.webp"
+    }
+   },
+   "diskoa": {
+    "id": "a6e40f1b-a769-42af-8021-790fa6653f2a",
+    "collection": "diskoak",
+    "slug": "entrexantak-eta",
+    "title": "Entrexantak eta ...",
+    "uri": "/xutik/entrexantak-eta",
+    "irudia": "https://www.musikaberria.eus/storage/assets/xutik-entrexantak-lp-azala.jpeg",
+    "irudia_tamainak": {
+     "200x200": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/2253ac2ce8b57f55f04fa67110c791c2/xutik-entrexantak-lp-azala.webp",
+     "400x400": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/fe813b3c2aba617ad243d6b7abc63690/xutik-entrexantak-lp-azala.webp",
+     "700x700": "https://www.musikaberria.eus/img/containers/assets/xutik-entrexantak-lp-azala.jpeg/2ee65c627f929c4cde717227f2943a12/xutik-entrexantak-lp-azala.webp"
+    }
+   },
+   "generoak": [
+    "rocka",
+    "reggaea",
+    "ska"
+   ],
+   "date": "2026-12-04",
+   "iraupena_segundotan": null,
+   "iturria": "youtube"
+  }
+ ]
+}

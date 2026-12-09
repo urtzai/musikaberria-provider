@@ -1,0 +1,58 @@
+{
+ "audioa": {
+  "entry_id": "11111111-2222-3333-4444-555555555555",
+  "collection": "abestiak",
+  "slug": "4-korrika-txekor-mix",
+  "title": "Korrika (Txekor mix)",
+  "provider": "wowza",
+  "stream_url": "https://stream1.example.invalid/vod-musikaberria/_definst_/smil:audio/11111111-2222-3333-4444-555555555555/aaaa/vod/aac-v1/stream.smil/playlist.m3u8?wowzatokenendtime=4102444800&wowzatokensession=session&wowzatokenhash=hash",
+  "requested_source": "auto",
+  "format": "hls",
+  "presentation": "aac-abr",
+  "renditions_kbps": [
+   96,
+   192,
+   320
+  ],
+  "lossless": false,
+  "session_id": "2bec3ac143acaa53a80f4750841b5496",
+  "expires_at": "2026-12-09T18:30:02+00:00",
+  "renew_after": "2026-12-09T18:25:02+00:00"
+ },
+ "bandcamp": {
+  "entry_id": "0fa3ba87-8a11-4dc5-8e1c-2ff40d10c163",
+  "collection": "abestiak",
+  "slug": "side-b",
+  "title": "Side B",
+  "provider": "bandcamp",
+  "stream_url": "https://bandcamp.com/stream_redirect?enc=mp3-128&track_id=1234567890&ts=1700000000&t=abc",
+  "embed_url": null,
+  "requested_source": "auto",
+  "requested_quality": "standard",
+  "selected_quality": "standard",
+  "available_qualities": [
+   "standard"
+  ],
+  "format": "mp3",
+  "episode_index": null,
+  "expires_at": null
+ },
+ "youtube": {
+  "entry_id": "efe6ac90-36ec-4304-aac4-7fa9b407a582",
+  "collection": "abestiak",
+  "slug": "segi-dezala-dantzak",
+  "title": "Segi dezala dantzak",
+  "provider": "youtube",
+  "stream_url": "https://youtu.be/AAAAAAAAAAA",
+  "embed_url": "https://www.youtube.com/embed/AAAAAAAAAAA",
+  "requested_source": "auto",
+  "requested_quality": "standard",
+  "selected_quality": "standard",
+  "available_qualities": [
+   "standard"
+  ],
+  "format": "embed",
+  "episode_index": null,
+  "expires_at": null
+ }
+}
