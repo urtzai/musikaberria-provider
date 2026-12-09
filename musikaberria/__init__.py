@@ -16,7 +16,7 @@ and its playback is routed to the YouTube Music provider when the server has one
 from __future__ import annotations
 
 import time
-from collections.abc import Sequence
+from collections.abc import AsyncGenerator, Sequence
 from typing import TYPE_CHECKING, Any, TypeVar, cast
 
 from music_assistant_models.enums import MediaType, ProviderFeature, StreamType
@@ -65,6 +65,7 @@ from .helpers import (
     parse_playlist,
     parse_podcast,
     parse_track,
+    parse_user_playlist,
     song_source,
 )
 
@@ -389,6 +390,27 @@ class MusikaBerriaProvider(MusicProvider):
         ]
 
     @use_cache(CACHE_TTL, allow_expired_cache=True)
+    async def get_podcast(self, prov_podcast_id: str) -> Podcast:
+        """Return one podcast of the platform."""
+        return self._parse(parse_podcast, await self._get(self.client.podcast, prov_podcast_id))
+
+    async def get_podcast_episodes(
+        self,
+        prov_podcast_id: str,
+    ) -> AsyncGenerator[PodcastEpisode]:
+        """Yield the episodes of a podcast, oldest first."""
+        podcast = await self.get_podcast(prov_podcast_id)
+        entries = await self._podcast_episodes(prov_podcast_id)
+        for position, entry in enumerate(entries):
+            yield self._parse_episode(entry, podcast=podcast, position=position)
+
+    @use_cache(CACHE_TTL, allow_expired_cache=True)
+    async def _podcast_episodes(self, prov_podcast_id: str) -> list[dict[str, Any]]:
+        """Return the episodes of a podcast, oldest first, as the platform serves them."""
+        return await self.client.episodes(
+            podcasta_slug=prov_podcast_id, sort="date", per_page=PAGE_SIZE
+        )
+
     # --- playback ---------------------------------------------------------
 
     async def get_stream_details(self, item_id: str, media_type: MediaType) -> StreamDetails:
@@ -517,6 +539,70 @@ class MusikaBerriaProvider(MusicProvider):
             self.logger.debug("Could not report playback to Musika Berria: %s", err)
 
     # --- library ----------------------------------------------------------
+
+    async def get_library_artists(self) -> AsyncGenerator[Artist]:
+        """Yield the artists the signed-in account follows."""
+        async for entry in self._favourites("taldeak"):
+            try:
+                yield self._parse(parse_artist, entry)
+            except (KeyError, ValueError) as err:
+                self.report_skipped_sync_item(MediaType.ARTIST, entry.get("slug"), err)
+
+    async def get_library_albums(self) -> AsyncGenerator[Album]:
+        """Yield the albums the signed-in account saved."""
+        async for entry in self._favourites("diskoak"):
+            try:
+                yield self._parse(parse_album, entry)
+            except (KeyError, ValueError) as err:
+                self.report_skipped_sync_item(MediaType.ALBUM, entry.get("slug"), err)
+
+    async def get_library_tracks(self) -> AsyncGenerator[Track]:
+        """Yield the songs the signed-in account saved."""
+        async for entry in self._favourites("abestiak"):
+            slug = entry.get("slug")
+            if not self._is_available(song_source(entry)):
+                self.report_skipped_sync_item(
+                    MediaType.TRACK,
+                    slug if isinstance(slug, str) else None,
+                    MediaNotFoundError("Musika Berria serves this song as an unplayable embed"),
+                )
+                continue
+            try:
+                yield self._parse_track(entry)
+            except (KeyError, ValueError) as err:
+                self.report_skipped_sync_item(MediaType.TRACK, slug, err)
+
+    async def get_library_playlists(self) -> AsyncGenerator[Playlist]:
+        """Yield the playlists of the signed-in account."""
+        if not self.client.token:
+            return
+        try:
+            entries = await self.client.user_playlists()
+        except (MusikaBerriaError, KeyError) as err:
+            self.logger.warning("Could not read the playlists of the account: %s", err)
+            return
+        for entry in entries:
+            try:
+                yield parse_user_playlist(entry, domain=self.domain, instance_id=self.instance_id)
+            except (KeyError, ValueError) as err:
+                self.report_skipped_sync_item(MediaType.PLAYLIST, entry.get("slug"), err)
+
+    async def _favourites(self, collection: str) -> AsyncGenerator[dict[str, Any]]:
+        """Yield the favourites of the signed-in account, one page at a time."""
+        if not self.client.token:
+            return
+        page = 1
+        while True:
+            try:
+                entries = await self.client.favourites(collection, page=page, per_page=PAGE_SIZE)
+            except (MusikaBerriaError, KeyError) as err:
+                self.logger.warning("Could not read the favourites of the account: %s", err)
+                return
+            for entry in entries:
+                yield entry
+            if len(entries) < PAGE_SIZE:
+                return
+            page += 1
 
     # --- parsing helpers --------------------------------------------------
 
