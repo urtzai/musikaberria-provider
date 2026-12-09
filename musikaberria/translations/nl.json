@@ -1,6 +1,7 @@
 {
   "manifest": {
-    "name": "Voorbeeldmuziek",
-    "description": "Een paar testtonen om af te spelen, om te laten zien hoe een muziekbron werkt."
+    "name": "Musika Berria",
+    "description": "Baskische muziek van musikaberria.eus: artiesten, albums, nummers, afspeellijsten en podcasts.",
+    "support_url": "https://github.com/urtzai/musikaberria-provider/issues"
   }
 }
