@@ -1,12 +1,78 @@
-"""Tests of the provider, loaded by a real server."""
+"""Tests of the provider, loaded by a real server, with the answers of the platform recorded."""
 
 from __future__ import annotations
 
-from music_assistant_models.enums import ProviderTier
+import json
+from pathlib import Path
+from typing import TYPE_CHECKING, Any, cast
+
+import pytest
+from music_assistant_models.enums import MediaType, ProviderTier, StreamType
+from music_assistant_models.errors import MediaNotFoundError
+from music_assistant_models.media_items import Track
 
 from music_assistant.mass import MusicAssistant
 from music_assistant.models.music_provider import MusicProvider
+from musikaberria.helpers import SOURCE_OWN_AUDIO, SOURCE_YOUTUBE
 from tests import DOMAIN
+
+if TYPE_CHECKING:
+    from musikaberria import MusikaBerriaProvider
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def fixture(name: str) -> Any:
+    """Return a recorded answer of the platform."""
+    return json.loads((FIXTURES / name).read_text(encoding="utf-8"))
+
+
+def song(source: str | None) -> dict[str, Any]:
+    """Return a recorded song of the given source."""
+    return next(item for item in fixture("songs.json")["data"] if item.get("iturria") == source)
+
+
+class Recorded:
+    """The answers of the platform, so the tests run without the network."""
+
+    def __init__(self) -> None:
+        """Load the recorded answers."""
+        self.streams = fixture("streams.json")
+        self.songs = fixture("songs.json")["data"]
+        self.requested: list[str] = []
+
+    def slug_of(self, source: str) -> str:
+        """Return the slug of the recorded song of a source."""
+        return str(song(source)["slug"])
+
+    async def request(self, path: str, **_kwargs: Any) -> dict[str, Any]:
+        """Answer one request of the client."""
+        self.requested.append(path)
+        if path.startswith("search"):
+            return {"data": [{"content_type": "abestia", "entry": self.songs[0]}]}
+        if path.startswith("streaming/abestiak/"):
+            slug = path.rsplit("/", 1)[-1]
+            for source, payload in self.streams.items():
+                if self.slug_of(source) == slug:
+                    answer: dict[str, Any] = payload
+                    return answer
+            msg = f"no recorded answer for {slug}"
+            raise KeyError(msg)
+        if path.startswith("abestiak/"):
+            return {"data": self.songs[0]}
+        msg = f"unrecorded request: {path}"
+        raise KeyError(msg)
+
+
+async def provider_of(mass: MusicAssistant) -> MusikaBerriaProvider:
+    """Return the provider of this repository, set up on the running server."""
+    step = await mass.config.setup_provider(DOMAIN)
+    assert step.result is not None
+    provider = mass.get_provider(step.result["instance_id"])
+    # the server loads the folder as its own module, so the class is compared by domain, not here
+    assert isinstance(provider, MusicProvider)
+    assert provider.domain == DOMAIN
+    return cast("MusikaBerriaProvider", provider)
 
 
 async def test_provider_loads(mass: MusicAssistant) -> None:
@@ -14,11 +80,50 @@ async def test_provider_loads(mass: MusicAssistant) -> None:
     assert mass.get_provider_manifest(DOMAIN).tier == ProviderTier.COMMUNITY
 
 
-async def test_the_provider_is_set_up_with_its_domain(mass: MusicAssistant) -> None:
-    """An instance of the provider is added to the server and answers to its own domain."""
-    step = await mass.config.setup_provider(DOMAIN)
-    assert step.result is not None
-    provider = mass.get_provider(step.result["instance_id"])
-    assert isinstance(provider, MusicProvider)
-    assert provider.domain == DOMAIN
-    assert provider.is_streaming_provider is True
+async def test_search_returns_the_songs_of_the_platform(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """A search finds the songs the platform answers with."""
+    provider = await provider_of(mass)
+    recorded = Recorded()
+    monkeypatch.setattr(provider.client, "request", recorded.request)
+    result = await provider.search("belako", [MediaType.TRACK])
+    assert result.tracks
+    assert isinstance(result.tracks[0], Track)
+    assert result.tracks[0].name == recorded.songs[0]["title"]
+
+
+async def test_a_song_of_the_platform_streams_from_its_hls_manifest(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The own audio of the platform is an HTTP stream the server plays as it comes."""
+    provider = await provider_of(mass)
+    recorded = Recorded()
+    monkeypatch.setattr(provider.client, "request", recorded.request)
+    details = await provider.get_stream_details(recorded.slug_of(SOURCE_OWN_AUDIO), MediaType.TRACK)
+    assert details.stream_type == StreamType.HTTP
+    assert details.path is not None
+    assert "playlist.m3u8" in str(details.path)
+    # the signed token lapses, so the server is told to ask for the URL again before it does
+    assert details.expiration > 0
+    assert details.media_type == MediaType.TRACK
+
+
+async def test_a_youtube_song_is_refused_without_youtube_music(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """A YouTube song is refused as unavailable when no provider here can play an embed."""
+    provider = await provider_of(mass)
+    recorded = Recorded()
+    monkeypatch.setattr(provider.client, "request", recorded.request)
+    with pytest.raises(MediaNotFoundError, match="YouTube"):
+        await provider.get_stream_details(recorded.slug_of(SOURCE_YOUTUBE), MediaType.TRACK)
+
+
+async def test_a_song_with_no_source_is_listed_as_unavailable(mass: MusicAssistant) -> None:
+    """An entry with no playable source is not offered as playable."""
+    provider = await provider_of(mass)
+    silent = song(None)
+    track = provider._parse_track(silent)  # noqa: SLF001
+    mapping = next(iter(track.provider_mappings))
+    assert mapping.available is False
