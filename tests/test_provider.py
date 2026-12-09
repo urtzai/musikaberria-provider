@@ -20,6 +20,7 @@ if TYPE_CHECKING:
     from musikaberria import MusikaBerriaProvider
 
 FIXTURES = Path(__file__).parent / "fixtures"
+PODCAST = "murmur"
 
 
 def fixture(name: str) -> Any:
@@ -39,6 +40,9 @@ class Recorded:
         """Load the recorded answers."""
         self.streams = fixture("streams.json")
         self.songs = fixture("songs.json")["data"]
+        self.podcast = next(
+            item for item in fixture("podcasts.json")["data"] if item["slug"] == PODCAST
+        )
         self.requested: list[str] = []
 
     def slug_of(self, source: str) -> str:
@@ -58,6 +62,11 @@ class Recorded:
                     return answer
             msg = f"no recorded answer for {slug}"
             raise KeyError(msg)
+        if path == f"podcastak/{PODCAST}":
+            podcast_answer: dict[str, Any] = {"data": self.podcast}
+            return podcast_answer
+        if path == "podcast-atalak":
+            return {"data": fixture("episodes.json")["data"]}
         if path.startswith("abestiak/"):
             return {"data": self.songs[0]}
         msg = f"unrecorded request: {path}"
@@ -127,3 +136,23 @@ async def test_a_song_with_no_source_is_listed_as_unavailable(mass: MusicAssista
     track = provider._parse_track(silent)  # noqa: SLF001
     mapping = next(iter(track.provider_mappings))
     assert mapping.available is False
+
+
+async def test_the_episodes_of_a_podcast_come_oldest_first(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The episodes of a podcast are numbered from the oldest, as Music Assistant sorts on it."""
+    provider = await provider_of(mass)
+    recorded = Recorded()
+    monkeypatch.setattr(provider.client, "request", recorded.request)
+    episodes = [episode async for episode in provider.get_podcast_episodes(PODCAST)]
+    assert len(episodes) == len(fixture("episodes.json")["data"])
+    assert [episode.position for episode in episodes] == list(range(len(episodes)))
+    assert all(episode.podcast.item_id == PODCAST for episode in episodes)
+
+
+async def test_a_guest_has_an_empty_library(mass: MusicAssistant) -> None:
+    """Without an account the provider offers nothing as a library, so nothing is ever removed."""
+    provider = await provider_of(mass)
+    assert [track async for track in provider.get_library_tracks()] == []
+    assert [playlist async for playlist in provider.get_library_playlists()] == []
