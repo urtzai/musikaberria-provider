@@ -226,8 +226,8 @@ class MusikaBerriaProvider(MusicProvider):
                 label="Play the YouTube songs through YouTube Music",
                 description=(
                     "Part of the catalogue is a YouTube embed, which cannot be streamed. With "
-                    "this on, such a song is played through the YouTube Music provider when it "
-                    "is set up; otherwise it is listed as unavailable."
+                    "this on and a YouTube Music provider set up in the server, such a song is "
+                    "played through it; otherwise it is listed as unavailable."
                 ),
             ),
         )
@@ -495,25 +495,17 @@ class MusikaBerriaProvider(MusicProvider):
         A YouTube song cannot be streamed, and this provider does not decode one: the stream comes
         from the YouTube Music provider, when the server has it set up and knows the video.
         """
-        if not self.config.get_value(CONF_YOUTUBE_VIA_YTMUSIC):
-            return None
-        providers = [
-            provider
-            for provider in self.mass.providers
-            if isinstance(provider, MusicProvider)
-            and provider.domain == YTMUSIC_DOMAIN
-            and provider.available
-        ]
-        if not providers:
+        provider = self._ytmusic_provider()
+        if provider is None:
             return None
         query = _video_id(payload) or str(payload.get("title") or item_id)
         try:
-            result = await providers[0].search(query, [MediaType.TRACK], limit=1)
+            result = await provider.search(query, [MediaType.TRACK], limit=1)
             if not result.tracks:
                 self.logger.debug("YouTube Music did not find '%s' (%s)", query, item_id)
                 return None
             found = result.tracks[0]
-            details: StreamDetails = await providers[0].get_stream_details(
+            details: StreamDetails = await provider.get_stream_details(
                 found.item_id, MediaType.TRACK
             )
         except Exception as err:  # noqa: BLE001  # another provider's failure is not ours
@@ -650,11 +642,30 @@ class MusikaBerriaProvider(MusicProvider):
             available=self._is_available(song_source(data)),
         )
 
+    def _ytmusic_provider(self) -> MusicProvider | None:
+        """
+        Return the YouTube Music provider of the server, when one can play a YouTube video.
+
+        Both the option of this provider and a YouTube Music provider set up in the server are
+        needed: this provider does not decode a YouTube video itself, so a song of that kind cannot
+        be played at all without one, and is offered as unavailable.
+        """
+        if not self.config.get_value(CONF_YOUTUBE_VIA_YTMUSIC):
+            return None
+        for provider in self.mass.providers:
+            if (
+                isinstance(provider, MusicProvider)
+                and provider.domain == YTMUSIC_DOMAIN
+                and provider.available
+            ):
+                return provider
+        return None
+
     def _is_available(self, source: str | None) -> bool:
         """Return whether a song of the given source can be played from this provider."""
         if is_playable_source(source):
             return True
-        return source == SOURCE_YOUTUBE and bool(self.config.get_value(CONF_YOUTUBE_VIA_YTMUSIC))
+        return source == SOURCE_YOUTUBE and self._ytmusic_provider() is not None
 
     def _remember_uuid(self, slug: str, uuid: str) -> None:
         """Keep the UUID of an entry, for the play tracking that runs later."""

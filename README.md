@@ -25,9 +25,11 @@ The platform serves a song from one of three sources, and declares which in its 
   asks for a fresh URL before the old one lapses.
 - **A Bandcamp track**, as a direct MP3.
 - **A YouTube embed**, about a third of the catalogue. An embed is not an audio stream, so Music
-  Assistant cannot play it as one. Such a song is listed, marked unavailable, and its playback is
-  routed to the **YouTube Music** provider when your server has it set up; without it, playback
-  stops with a clear message. You can turn the routing off in the settings of the provider.
+  Assistant cannot play it as one. Such a song is listed and marked available only when your server
+  has the **YouTube Music** provider set up, which is then the one that plays it; without that
+  provider the song is marked unavailable, and asking for it stops with a clear message. You can
+  turn the routing off in the settings of the provider, which marks every song of that kind
+  unavailable.
 - The rest of the catalogue declares **no source at all**: it is listed and marked unavailable.
 
 Measured on a random sample of the catalogue: 15 % own audio, 27 % Bandcamp, 30 % YouTube and 27 %

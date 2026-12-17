@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, cast
+from unittest.mock import MagicMock
 
 import pytest
 from music_assistant_models.enums import MediaType, ProviderTier, StreamType
@@ -136,6 +137,30 @@ async def test_a_song_with_no_source_is_listed_as_unavailable(mass: MusicAssista
     track = provider._parse_track(silent)  # noqa: SLF001
     mapping = next(iter(track.provider_mappings))
     assert mapping.available is False
+
+
+async def test_a_youtube_song_is_listed_as_unavailable_without_youtube_music(
+    mass: MusicAssistant,
+) -> None:
+    """A YouTube song is not offered as playable when no provider here can play an embed."""
+    provider = await provider_of(mass)
+    assert provider._ytmusic_provider() is None  # noqa: SLF001
+    track = provider._parse_track(song(SOURCE_YOUTUBE))  # noqa: SLF001
+    mapping = next(iter(track.provider_mappings))
+    assert mapping.available is False
+
+
+async def test_a_youtube_song_is_listed_as_available_with_youtube_music(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """A YouTube song is offered as playable when the server has YouTube Music set up."""
+    provider = await provider_of(mass)
+    youtube_music = MagicMock(spec=MusicProvider, domain="ytmusic", available=True)
+    monkeypatch.setitem(mass._providers, "ytmusic--test", youtube_music)  # noqa: SLF001
+    assert provider._ytmusic_provider() is youtube_music  # noqa: SLF001
+    track = provider._parse_track(song(SOURCE_YOUTUBE))  # noqa: SLF001
+    mapping = next(iter(track.provider_mappings))
+    assert mapping.available is True
 
 
 async def test_the_episodes_of_a_podcast_come_oldest_first(
