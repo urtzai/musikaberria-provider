@@ -90,11 +90,17 @@ stream gisa. Hartutako erabakia:
 2. **Garbi utzi ez dagoela erabilgarri** — `Track/Album` itemean `is_playable=False` eta
    `stream_details`-ek `MediaNotFoundError` argia ematen du (`"YouTube bideoa da; Music Assistant-ek
    ezin du embed bat jo. Konfiguratu YouTube Music providerra edo entzun plataforman."`).
-3. **YouTube Music-era bideratu** — MAren `ytmusic` providerra instalatuta badago
-   (`youtube_music` domaina), `get_stream_details`-ek bideoaren IDa erauzten du `stream_url`/`embed_url`
-  tik eta hantxe bilatzen du abestia (lehenik ID hutsagatik, gero artista+titulua). Aurkitzen badu,
+3. **YouTube Music-era bideratu** — MAren `ytmusic` providerra instalatuta eta erabilgarri badago
+   (`ytmusic` domaina), `get_stream_details`-ek bideoaren IDa erauzten du `stream_url`/`embed_url`
+   tik eta hantxe bilatzen du abestia (lehenik ID hutsagatik, gero artista+titulua). Aurkitzen badu,
    hango `StreamDetails`-ak itzultzen ditu. Konfigurazio-aukerak: `youtube_via_ytmusic` (bool, lehenetsi
    `true`).
+
+Itema **entzungarri gisa eskaintzeko baldintza biak** behar dira: `youtube_via_ytmusic` piztuta eta
+serverrean `ytmusic` provider erabilgarri bat (`_ytmusic_provider()`). Bestela itema `available=False`
+da — ez da bilaketan/ahots-Asistentean entzungarri gisa eskaintzen, eta `sync_library()`-k saltatzen
+du. Bideratzea bera huts egiteak (providerrak abestia ez aurkitzea) `MediaNotFoundError` garbia ematen
+du oraindik.
 
 Bideratzea ez da isila: erregistratzen da (`logger.info`) eta ezarpenetan dokumentatuta dago.
 
