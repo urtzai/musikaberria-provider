@@ -11,6 +11,9 @@ ez dira dokumentaziotik soilik hartuak: deiez egiaztatuak daude.
   katalogoa, bilaketa, chartak, streaming eta tracking publikoak dira. Tokenak erabiltzailearen gordeak,
   playlistak eta historia irekitzen ditu. Token oker batek `401` ematen du (client-ak freskatu dezan);
   tokenik ez badago, guest gisa zerbitzatzen du.
+- `/auth/login` eta `/auth/refresh` erantzunak `TokenPayload` bat dira (`data` pean):
+  `access_token`, `token_type`, `expires_at`, `abilities`, `user`. Eremuaren izena **`access_token`**
+  da (`token` ez). Kredentzial okerrek **`422`** ematen dute, ez `401`.
 - `Access-Control-Allow-Origin: *`. Dokumentazioak per-user throttling aipatzen du (`/streaming/*`,
   `/tracking/events`, `/search`), baina ez da `429`-ik ikusi probeetan.
 

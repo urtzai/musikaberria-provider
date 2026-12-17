@@ -14,6 +14,7 @@ from music_assistant_models.media_items import Track
 
 from music_assistant.mass import MusicAssistant
 from music_assistant.models.music_provider import MusicProvider
+from musikaberria import CONF_EMAIL, CONF_PASSWORD
 from musikaberria.helpers import SOURCE_OWN_AUDIO, SOURCE_YOUTUBE
 from tests import DOMAIN
 
@@ -53,6 +54,9 @@ class Recorded:
     async def request(self, path: str, **_kwargs: Any) -> dict[str, Any]:
         """Answer one request of the client."""
         self.requested.append(path)
+        if path == "auth/login":
+            login: dict[str, Any] = fixture("login.json")
+            return login
         if path.startswith("search"):
             return {"data": [{"content_type": "abestia", "entry": self.songs[0]}]}
         if path.startswith("streaming/abestiak/"):
@@ -181,3 +185,17 @@ async def test_a_guest_has_an_empty_library(mass: MusicAssistant) -> None:
     provider = await provider_of(mass)
     assert [track async for track in provider.get_library_tracks()] == []
     assert [playlist async for playlist in provider.get_library_playlists()] == []
+
+
+async def test_the_credentials_of_the_config_are_signed_in(
+    mass: MusicAssistant, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The e-mail and password of the config become a session instead of a refusal."""
+    provider = await provider_of(mass)
+    recorded = Recorded()
+    monkeypatch.setattr(provider.client, "request", recorded.request)
+    provider.config.values[CONF_EMAIL].value = "listener@example.eus"
+    provider.config.values[CONF_PASSWORD].value = "secret"
+    await provider.handle_async_init()
+    assert provider.client.token == fixture("login.json")["data"]["access_token"]
+    assert "auth/login" in recorded.requested
