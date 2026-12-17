@@ -123,6 +123,9 @@ class MusikaBerriaClient:
                     raise SourceUnavailableError(
                         str(payload.get("message", "Playback source is unavailable"))
                     )
+                if path.startswith("auth/"):
+                    # the platform answers a rejected credential or token with a validation error
+                    raise AuthenticationError("Musika Berria rejected the credentials")
                 raise MusikaBerriaError(
                     f"Musika Berria rejected the request: {payload.get('message')}"
                 )
@@ -145,8 +148,13 @@ class MusikaBerriaClient:
         return self._store_token(payload)
 
     def _store_token(self, payload: dict[str, Any]) -> str:
-        """Keep the token of an answer, refusing an answer that carries none."""
-        raw = _data_of(payload).get("token")
+        """
+        Keep the token of an answer, refusing an answer that carries none.
+
+        Both the sign-in and the rotation answer with a ``TokenPayload``, whose field the
+        specification names ``access_token``.
+        """
+        raw = _data_of(payload).get("access_token")
         if not isinstance(raw, str) or not raw:
             raise AuthenticationError("Musika Berria did not return a token")
         self.token = raw

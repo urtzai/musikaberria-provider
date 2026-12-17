@@ -156,6 +156,29 @@ async def test_a_rejected_token_is_its_own_error() -> None:
     await client.close()
 
 
+async def test_signing_in_keeps_the_token_of_the_answer() -> None:
+    """The sign-in answers with a TokenPayload, whose token is the access_token field."""
+    client = client_for(answering(fixture("login.json"), 200))
+    token = await client.login("listener@example.eus", "secret")
+    session = cast("FakeSession", client.session)
+    await client.close()
+    assert token == fixture("login.json")["data"]["access_token"]
+    assert client.token == token
+    assert session.calls[0]["url"].endswith("/auth/login")
+    assert session.calls[0]["json"] == {
+        "email": "listener@example.eus",
+        "password": "secret",
+    }
+
+
+async def test_credentials_the_platform_refuses_are_its_own_error() -> None:
+    """A 422 to a sign-in is a rejected credential, not a generic rejection."""
+    client = client_for(answering({"message": "These credentials do not match."}, 422))
+    with pytest.raises(AuthenticationError):
+        await client.login("listener@example.eus", "wrong")
+    await client.close()
+
+
 async def test_a_rate_limit_carries_the_wait_it_asks_for() -> None:
     """The wait of a 429 reaches the caller, which can honour it."""
     client = client_for(answering({"message": "Too many"}, 429, {"retry-after": "7"}))
