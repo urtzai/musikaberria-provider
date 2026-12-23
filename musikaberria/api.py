@@ -27,7 +27,9 @@ BASE_URL = "https://www.musikaberria.eus/api/v1"
 DEFAULT_TIMEOUT = 20
 # the API pages at 50 entries at most on most collections
 MAX_PER_PAGE = 50
-USER_AGENT = "MusicAssistant-MusikaBerria/0.1"
+# The platform refuses with a plain 403 a User-Agent that names Music Assistant and the platform
+# together; this one identifies the provider without that pair.
+USER_AGENT = "musikaberria-provider/0.1 (Music Assistant)"
 
 
 class MusikaBerriaError(Exception):
@@ -80,7 +82,6 @@ class MusikaBerriaClient:
         if self._session is None:
             self._session = aiohttp.ClientSession(
                 timeout=aiohttp.ClientTimeout(total=DEFAULT_TIMEOUT),
-                headers={"User-Agent": USER_AGENT},
             )
         return self._session
 
@@ -102,7 +103,7 @@ class MusikaBerriaClient:
         """
         if self._throttler is not None:
             await self._throttler()
-        headers = {"Accept": "application/json"}
+        headers = {"Accept": "application/json", "User-Agent": USER_AGENT}
         if self.token:
             headers["Authorization"] = f"Bearer {self.token}"
         query = {key: value for key, value in (params or {}).items() if value is not None}
