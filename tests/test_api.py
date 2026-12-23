@@ -9,6 +9,7 @@ from typing import TYPE_CHECKING, Any, cast
 import pytest
 
 from musikaberria.api import (
+    USER_AGENT,
     AuthenticationError,
     MusikaBerriaClient,
     MusikaBerriaError,
@@ -121,6 +122,20 @@ async def test_the_token_travels_in_the_authorization_header() -> None:
     session = cast("FakeSession", client.session)
     await client.close()
     assert session.calls[0]["headers"]["Authorization"] == "Bearer a-token"
+
+
+async def test_every_request_names_the_provider_as_its_user_agent() -> None:
+    """The platform reads the User-Agent of every request, so the client names itself on all of them."""
+    client = client_for(answering({"data": []}))
+    await client.charts()
+    session = cast("FakeSession", client.session)
+    await client.close()
+    assert session.calls[0]["headers"]["User-Agent"] == USER_AGENT
+
+
+def test_the_user_agent_does_not_name_music_assistant_and_the_platform_together() -> None:
+    """That pair is what the platform refuses with a 403, so the agent must not carry it."""
+    assert "musicassistant-musikaberria" not in USER_AGENT.lower()
 
 
 async def test_a_song_without_a_source_is_reported_as_unavailable() -> None:
